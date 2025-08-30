@@ -1,0 +1,392 @@
+<!--
+HOW TO USE:
+1. Replace all placeholder image/video paths in /assets/ with actual files
+2. Update the mailto email in the contact form action attribute
+3. All images should be optimized for web (recommended: max 800px width)
+4. Video should be compressed for web streaming
+5. Test accessibility with screen readers and keyboard navigation
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan — Independence & Heritage</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRJG1kmoTr4DM6XU2tgultQOU7MbULto7hA&s" alt="Pakistan Emblem" class="nav-logo">
+                <span class="nav-title">Pakistan</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#national-food" class="nav-link">National Food</a></li>
+                <li><a href="#national-bird" class="nav-link">National Bird</a></li>
+                <li><a href="#culture" class="nav-link">Culture</a></li>
+                <li><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main role="main">
+        <!-- Home Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Pakistan — Independence & Heritage</h1>
+                    <p class="hero-subtitle">Celebrating Independence Day: 14 August 1947</p>
+                    <p class="hero-description">
+                        Welcome to a celebration of Pakistan's rich heritage, diverse culture, and the remarkable journey to independence. 
+                        From the majestic mountains of the north to the Arabian Sea in the south, Pakistan stands as a testament to unity, 
+                        resilience, and the enduring spirit of its people.
+                    </p>
+                </div>
+                
+                <div class="video-card">
+                    <figure>
+                        <!-- <video 
+                            autoplay 
+                            loop 
+                            muted 
+                            playsinline 
+                            controls
+                            poster="/assets/images/anthem-poster.jpg"
+                            aria-label="Pakistan National Anthem - Qaumi Tarana">
+                            <source src=https://youtu.be/igozswk9nrs?si=T_8kFydsxA-FhxOK type="video/mp4">
+                            <p>Your browser does not support the video element. <a href="/assets/videos/qaumi-tarana.mp4">Download the video</a>.</p>
+                        </video> --><iframe width="560" height="315" src="https://www.youtube.com/embed/igozswk9nrs?si=CMHx2MHdMsCeDzDf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <figcaption>
+                            <strong>Pakistan National Anthem - Qaumi Tarana</strong><br>
+                            <em>Unmute to hear the anthem</em>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Pakistan's Independence</h2>
+                
+                <div class="history-content">
+                    <p>
+                        The journey to Pakistan's independence began in the early 20th century, marked by the visionary leadership of Muhammad Ali Jinnah and the All India Muslim League. The demand for a separate homeland for Muslims gained momentum through constitutional reforms and political movements, culminating in the historic Lahore Resolution of 1940.
+                    </p>
+                    <p>
+                        The struggle for independence was characterized by peaceful political movements, constitutional negotiations, and the unwavering commitment of millions of Muslims across the subcontinent. The partition of British India in 1947 created two independent nations, with Pakistan emerging as the world's first Islamic republic.
+                    </p>
+                    <p>
+                        Since independence, Pakistan has grown into a diverse nation of over 220 million people, representing various ethnicities, languages, and cultures. The country continues to honor its founding principles while building a modern, progressive society that celebrates both its Islamic heritage and cultural diversity.
+                    </p>
+                </div>
+
+                <h3>Leaders of Independence</h3>
+                <div class="leaders-grid">
+                    <figure class="leader-card">
+                        <img src="https://pid.gov.pk/pid_beta/admin/uploads/profile/1.jpg" alt="Muhammad Ali Jinnah, Founder of Pakistan" loading="lazy"  >
+                        <figcaption>
+                            <h4>Muhammad Ali Jinnah</h4>
+                            <p class="leader-title">Founder of Pakistan</p>
+                            <p class="leader-lifespan">1876-1948</p>
+                            <p class="leader-bio">
+                                Known as Quaid-e-Azam (Great Leader), Jinnah led the Muslim League and successfully negotiated Pakistan's independence. His vision of a democratic, progressive Pakistan continues to inspire the nation.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://www.pakistanhc.org.nz/wp-content/uploads/2024/08/wp_post_2.jpeg" alt="Allama Muhammad Iqbal, National Poet" loading="lazy">
+                        <figcaption>
+                            <h4>Allama Muhammad Iqbal</h4>
+                            <p class="leader-title">National Poet & Philosopher</p>
+                            <p class="leader-lifespan">1877-1938</p>
+                            <p class="leader-bio">
+                                A visionary poet and philosopher, Iqbal's poetry awakened Muslim consciousness and inspired the Pakistan movement. His concept of Khudi (selfhood) remains central to Pakistani identity.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://images.findagrave.com/photos/2020/278/150215695_71826bb7-e8d5-4351-b58f-d3759cd88934.jpeg" alt="Liaquat Ali Khan, First Prime Minister" loading="lazy">
+                        <figcaption>
+                            <h4>Liaquat Ali Khan</h4>
+                            <p class="leader-title">First Prime Minister</p>
+                            <p class="leader-lifespan">1895-1951</p>
+                            <p class="leader-bio">
+                                Pakistan's first Prime Minister, Liaquat Ali Khan worked tirelessly to establish democratic institutions and foreign relations. His leadership laid the foundation for Pakistan's early development.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEzWHiZfLW_mvQ8SsvLKItaI4EC8cYmDPYDw&s" alt="Fatima Jinnah, Mother of the Nation" loading="lazy">
+                        <figcaption>
+                            <h4>Fatima Jinnah</h4>
+                            <p class="leader-title">Mother of the Nation</p>
+                            <p class="leader-lifespan">1893-1967</p>
+                            <p class="leader-bio">
+                                Sister of Quaid-e-Azam and a prominent political figure, Fatima Jinnah championed women's rights and social welfare. She remains a symbol of women's empowerment in Pakistan.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSzO99MaicOtWNUCc3X3MRObvy8B7dpnmbNQ&s" alt="Sir Syed Ahmed Khan, Educational Reformer" loading="lazy">
+                        <figcaption>
+                            <h4>Sir Syed Ahmed Khan</h4>
+                            <p class="leader-title">Educational Reformer</p>
+                            <p class="leader-lifespan">1817-1898</p>
+                            <p class="leader-bio">
+                                Founder of Aligarh Muslim University, Sir Syed pioneered modern education for Muslims. His reformist ideas and emphasis on scientific education influenced generations of Muslim leaders.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbJjm5WwHOiG-dq-aF7ZNysdLoA6dEJSSfw&s" alt="Chaudhry Rehmat Ali, Coined Pakistan Name" loading="lazy">
+                        <figcaption>
+                            <h4>Chaudhry Rehmat Ali</h4>
+                            <p class="leader-title">Coined 'Pakistan' Name</p>
+                            <p class="leader-lifespan">1897-1951</p>
+                            <p class="leader-bio">
+                                A Cambridge student who coined the name 'Pakistan' in his 1933 pamphlet. The name represents the regions: Punjab, Afghan Province, Kashmir, Sindh, and Balochistan.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="leader-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/1920_Mohammad_Ali_Jauhar.jpg/250px-1920_Mohammad_Ali_Jauhar.jpg" alt="Maulana Muhammad Ali Jauhar, Freedom Fighter" loading="lazy">
+                        <figcaption>
+                            <h4>Maulana Muhammad Ali Jauhar</h4>
+                            <p class="leader-title">Freedom Fighter & Journalist</p>
+                            <p class="leader-lifespan">1878-1931</p>
+                            <p class="leader-bio">
+                                A prominent journalist and freedom fighter, Jauhar used his newspaper 'Comrade' to advocate for Muslim rights. His passionate speeches and writings inspired the independence movement.
+                            </p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- National Food Section -->
+        <section id="national-food" class="food-section">
+            <div class="container">
+                <h2>National Food</h2>
+                <p class="section-intro">
+                    Pakistani cuisine is a rich tapestry of flavors, influenced by Central Asian, Persian, and Indian culinary traditions. 
+                    Each region offers unique dishes that reflect the country's diverse geography and cultural heritage.
+                </p>
+
+                <div class="food-grid">
+                    <article class="food-card">
+                        <img src="https://soyummyrecipes.com/wp-content/uploads/2023/08/Lamb-biryani.jpg" alt="Aromatic Pakistani Biryani with rice and meat" loading="lazy">
+                        <div class="food-content">
+                            <h3>Biryani</h3>
+                            <p class="food-region">Hyderabad, Sindh</p>
+                            <p class="food-description">
+                                A fragrant rice dish layered with tender meat, aromatic spices, and caramelized onions. 
+                                Each region has its own variation, from the spicy Karachi biryani to the milder Sindhi version.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="https://ticklethosetastebuds.com/wp-content/uploads/2021/07/1-750x1061.png" alt="Slow-cooked Nihari stew with tender meat" loading="lazy">
+                        <div class="food-content">
+                            <h3>Nihari</h3>
+                            <p class="food-region">Delhi Gate, Lahore</p>
+                            <p class="food-description">
+                                A slow-cooked meat stew traditionally served for breakfast. 
+                                The rich, spicy gravy is simmered overnight with bone marrow for authentic flavor.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNuG0kzlLig2R3EtrEMr7ZJc1huFYXjozpLA&s" alt="Spiced Chapli Kebab patties" loading="lazy">
+                        <div class="food-content">
+                            <h3>Chapli Kebab</h3>
+                            <p class="food-region">Peshawar, Khyber Pakhtunkhwa</p>
+                            <p class="food-description">
+                                Flat, spiced meat patties made with minced meat, onions, tomatoes, and aromatic spices. 
+                                A specialty of the Pashtun region, served with naan bread and chutney.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="food-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNDUcORb_Tawy3bGDl5B3TrdAIOFJ3zeUIYQ&s" alt="Traditional Sajji roasted lamb" loading="lazy">
+                        <div class="food-content">
+                            <h3>Sajji</h3>
+                            <p class="food-region">Balochistan</p>
+                            <p class="food-description">
+                                Whole lamb or chicken marinated in local spices and slow-roasted over charcoal. 
+                                This traditional Balochi dish is often served at celebrations and gatherings.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- National Bird Section -->
+        <section id="national-bird" class="bird-section">
+            <div class="container">
+                <h2>National Bird</h2>
+                <p class="section-intro">
+                    The Chukar Partridge represents Pakistan's natural heritage and the country's commitment to wildlife conservation.
+                </p>
+
+                <div class="bird-card">
+                    <figure>
+                        <img src="https://aalmiakhbar.com/wp-content/uploads/2020/08/cahkor-e1597296181481.jpg" alt="Chukar Partridge in natural habitat" loading="lazy">
+                        <figcaption>
+                            <h3>Chukar Partridge</h3>
+                            <p class="scientific-name"><em>Alectoris chukar</em></p>
+                            <p class="habitat"><strong>Habitat:</strong> Rocky hillsides and mountainous regions across Pakistan</p>
+                            <p class="fun-fact"><strong>Fun Fact:</strong> The Chukar Partridge is known for its distinctive call that sounds like "chuck-chuck-chukar," from which it gets its name. These birds are excellent climbers and can navigate steep, rocky terrain with remarkable agility.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culture Section -->
+        <section id="culture" class="culture-section">
+            <div class="container">
+                <h2>Culture</h2>
+                
+                <div class="culture-content">
+                    <p>
+                        Pakistan's culture is a vibrant mosaic of traditions, languages, and customs. With over 70 languages spoken, including Urdu as the national language, the country celebrates linguistic diversity while maintaining national unity. Traditional clothing varies by region, from the elegant shalwar kameez to the colorful ajrak of Sindh.
+                    </p>
+                    <p>
+                        Music and arts hold special significance, with qawwali (Sufi devotional music) being a UNESCO-recognized cultural heritage. The country celebrates numerous festivals including Eid-ul-Fitr, Eid-ul-Adha, Pakistan Day (March 23), and Independence Day (August 14). Cricket serves as more than a sport—it's a national passion that unites people across all backgrounds.
+                    </p>
+                    <p>
+                        Pakistani arts and crafts showcase centuries-old traditions, from intricate embroidery and hand-woven carpets to pottery and woodwork. The truck art of Pakistan, with its colorful, detailed paintings, has gained international recognition as a unique form of folk art.
+                    </p>
+                </div>
+
+                <h3>Cultural Timeline</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">1947</div>
+                        <div class="timeline-content">
+                            <h4>Independence & Nation Building</h4>
+                            <p>Establishment of Pakistan as an independent nation, beginning of cultural identity formation</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1956</div>
+                        <div class="timeline-content">
+                            <h4>First Constitution</h4>
+                            <p>Pakistan becomes the world's first Islamic republic with democratic governance</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1973</div>
+                        <div class="timeline-content">
+                            <h4>Current Constitution</h4>
+                            <p>Adoption of the current constitution ensuring fundamental rights and cultural freedoms</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1992</div>
+                        <div class="timeline-content">
+                            <h4>Cricket World Cup Victory</h4>
+                            <p>Pakistan wins the Cricket World Cup, strengthening national pride and sports culture</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2008</div>
+                        <div class="timeline-content">
+                            <h4>UNESCO Recognition</h4>
+                            <p>Qawwali music tradition recognized as UNESCO Intangible Cultural Heritage</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <h4>Modern Pakistan</h4>
+                            <p>Celebration of 77 years of independence with renewed focus on cultural preservation and innovation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Email:</strong>hassanraza01245@gmail.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location:</strong> Hyderabad sindh, Pakistan
+                        </div>
+                        <div class="contact-item">
+                            <strong>Social Media:</strong> @hassanraza01245
+                        </div>
+                        
+                        <div class="map-container">
+                            <img src="https://www.researchgate.net/publication/328373328/figure/fig1/AS:11431281272024359@1723836766872/Map-of-the-provinces-and-federal-territories-of-Pakistan-Image-credit-University-of.tif" alt="Map of Pakistan showing major cities and regions" loading="lazy">
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <h3>Send us a Message</h3>
+                        <form action="mailto:info@example.com" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required aria-required="true">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required aria-required="true">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-description">
+                    <p>A celebration of Pakistan's independence, heritage, and cultural diversity. Honoring the vision of our founding fathers and the spirit of our nation.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home" class="back-to-top">Back to Top</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 M.HASSAN RAZA All rights reserved.</p>
+                <p>Made for education & celebration</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 
